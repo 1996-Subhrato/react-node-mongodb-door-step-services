@@ -1,0 +1,38 @@
+{
+  "name": "carecall-api",
+  "version": "1.0.0",
+  "description": "Production-grade backend for CareCall Door Step Services",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "node test_all_apis.js && node test_suite.js",
+    "test:apis": "node test_all_apis.js",
+    "test:security": "node test_suite.js"
+  },
+  "keywords": [
+    "door-step-services",
+    "mern",
+    "express",
+    "mongodb",
+    "security",
+    "rbac"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.1",
+    "express-fileupload": "^1.5.1",
+    "express-rate-limit": "^8.7.4",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.9.0",
+    "nodemailer": "^10.5.0",
+    "nodemon": "^3.1.7"
+  }
+}

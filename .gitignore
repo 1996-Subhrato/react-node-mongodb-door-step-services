@@ -1,0 +1,47 @@
+# Dependency directories
+node_modules/
+*/node_modules/
+
+# Environment and sensitive credential files
+.env
+.env.*
+!.env.example
+*/.env
+*/.env.*
+!*/.env.example
+
+# Production build outputs
+dist/
+build/
+client/dist/
+
+# Logs and runtime artifacts
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dynamic user uploads
+api/public/images/upload_*
+
+# Editor & OS metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backup and zip archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+api.zip
+client.zip

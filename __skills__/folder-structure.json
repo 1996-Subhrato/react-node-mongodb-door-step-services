@@ -1,0 +1,30 @@
+{
+  "root": {
+    "backend": {
+      "app.js": "Application entry point",
+      "mysql.config.js": "DB Connection pool",
+      "db.sql": "Schema definition",
+      "controllers/": "Business logic (async functions)",
+      "routes/": "Express route definitions",
+      "middleware/": "Auth & Validation logic",
+      "public/": "Static assets and uploads",
+      "utils/": "Helper services (Email, etc.)"
+    },
+    "frontend": {
+      "src": {
+        "main.jsx": "Vite entry point",
+        "App.jsx": "Root component & Routing",
+        "pages/": "Role-based views (User/Seller/Admin)",
+        "components/": "Reusable UI components",
+        "services/": "API service layer (Axios)",
+        "store/": "Global state (Zustand)",
+        "context/": "Auth & Theme context",
+        "hooks/": "Custom logic hooks",
+        "layouts/": "Shared master templates",
+        "routes/": "Route configuration"
+      },
+      "public/": "Static assets (logos, icons)"
+    },
+    "skills/": "Architecture blueprints & standards"
+  }
+}

@@ -1,0 +1,186 @@
+/* General styling */
+* {
+  box-sizing: border-box;
+}
+
+.bathroom-cleaning-page {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rating-score {
+  background-color: #4caf50;
+  color: white;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.reviews {
+  color: gray;
+  font-size: 0.9rem;
+}
+
+/* Layout styling */
+.content-container {
+  display: flex;
+  gap: 20px;
+}
+
+.service-selection {
+  min-width: 200px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.service-selection h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.services {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.service-item {
+  background-color: #eaeaea;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.service-item:hover {
+  background-color: #d5d5d5;
+}
+
+/* Carousel styling */
+.image-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  flex-grow: 1;
+}
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.5);
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 5px;
+  z-index: 10;
+}
+
+.carousel-button:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.carousel-button:nth-of-type(1) {
+  left: 10px;
+}
+
+.carousel-button:nth-of-type(2) {
+  right: 10px;
+}
+
+.image-carousel img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.overlay-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Container for the whole content */
+.content-container {
+  display: flex;
+  /* justify-content: center; */
+  /* align-items: center; */
+  padding: 20px;
+}
+
+/* Styling for the service card container */
+.service-card-container {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.service-card-container h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Flex container for cards */
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  /* Allows cards to wrap */
+  justify-content: center;
+  /* Centers the cards */
+  gap: 10px;
+  /* Spacing between cards */
+}
+
+/* Individual card styling */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: #ffffff;
+  width: 90px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+}
+
+.service-image {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 5px;
+}
+
+.service-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
